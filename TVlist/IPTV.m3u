@@ -61,8 +61,6 @@ http://192.168.10.1:8888/rtp/239.2.1.189:8000
 #EXTINF:-1 tvg-id="131" tvg-name="BTV国际频道" tvg-logo="http://532i.github.io/TVlist/logo/BRTVGUOJI.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225804/10000100000000060000000000025033_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",BRTV国际[高清]
 http://192.168.10.1:8888/rtp/239.2.1.235:8000
 
-#EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视[高清]
-http://192.168.10.1:8888/rtp/239.2.1.131:8024
 #EXTINF:-1 tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HUNAN.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视[高清]
 http://192.168.10.1:8888/rtp/239.2.1.132:8012
 #EXTINF:-1 tvg-id="44" tvg-name="江苏卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGSU.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225881/10000100000000060000000000025507_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视[高清]
