@@ -35,13 +35,32 @@ http://192.168.10.1:8888/rtp/239.2.1.184:8000
 http://192.168.10.1:8888/rtp/239.2.1.151:8144
 #EXTINF:-1 tvg-id="18" tvg-name="CCTV-5+" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-5p.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225819/10000100000000060000000000025043_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5+体育赛事[高清]
 http://192.168.10.1:8888/rtp/239.2.1.130:8004
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV-16高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-16.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.206:8000
-#EXTINF:-1 tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4K.png" group-title="4K",CCTV-4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.245:2000
+#EXTINF:-1 tvg-id="341" tvg-name="CCTV-4欧洲高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4EUO.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226138/10000100000000060000000001154838_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4中文国际欧洲[高清]
+http://192.168.10.1:8888/rtp/239.2.1.213:4220
+#EXTINF:-1 tvg-id="342" tvg-name="CCTV-4美洲高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4AME.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226149/10000100000000060000000001154841_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4中文国际美洲[高清]
+http://192.168.10.1:8888/rtp/239.2.1.214:4220
 
 #EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视[高清]
 http://192.168.10.1:8888/rtp/239.2.1.131:8024
+#EXTINF:-1 tvg-id="22" tvg-name="BRTV文艺高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV2.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225868/10000100000000060000000000025097_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京文艺[高清]
+http://192.168.10.1:8888/rtp/239.2.1.242:8000
+#EXTINF:-1 tvg-id="23" tvg-name="BRTV纪实科教高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV3.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226143/10000100000000060000000001010594_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京纪实科教[高清]
+http://192.168.10.1:8888/rtp/239.2.1.115:8000
+#EXTINF:-1 tvg-id="24" tvg-name="BRTV影视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV4.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226094/10000100000000060000000000804258_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京影视[高清]
+http://192.168.10.1:8888/rtp/239.2.1.158:8000
+#EXTINF:-1 tvg-id="25" tvg-name="BRTV财经高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV5.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226134/10000100000000060000000001010593_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京财经[高清]
+http://192.168.10.1:8888/rtp/239.2.1.116:8000
+#EXTINF:-1 tvg-id="26" tvg-name="BRTV体育休闲高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV6.png" group-title="北京",北京体育休闲[高清]
+http://192.168.10.1:8888/rtp/239.2.1.243:8000
+#EXTINF:-1 tvg-id="27" tvg-name="BRTV生活高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV7.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226141/10000100000000060000000001010592_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京生活[高清]
+http://192.168.10.1:8888/rtp/239.2.1.117:8000
+#EXTINF:-1 tvg-id="29" tvg-name="BRTV新闻高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV9.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226092/10000100000000060000000000804251_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京新闻[高清]
+http://192.168.10.1:8888/rtp/239.2.1.159:8000
+#EXTINF:-1 tvg-id="28" tvg-name="BRTV卡酷少儿高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV10.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226133/10000100000000060000000000943150_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卡酷少儿[高清]
+http://192.168.10.1:8888/rtp/239.2.1.189:8000
+#EXTINF:-1 tvg-id="131" tvg-name="BTV国际频道" tvg-logo="http://532i.github.io/TVlist/logo/BRTVGUOJI.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225804/10000100000000060000000000025033_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京国际[高清]
+http://192.168.10.1:8888/rtp/239.2.1.235:8000
+
 #EXTINF:-1 tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HUNAN.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视[高清]
 http://192.168.10.1:8888/rtp/239.2.1.132:8012
 #EXTINF:-1 tvg-id="44" tvg-name="江苏卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGSU.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225881/10000100000000060000000000025507_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视[高清]
@@ -118,50 +137,6 @@ http://192.168.10.1:8888/rtp/239.2.1.57:8152
 http://192.168.10.1:8888/rtp/239.2.1.54:4120
 #EXTINF:-1 tvg-id="174" tvg-name="CETV4" tvg-logo="http://532i.github.io/TVlist/logo/CETV4.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226054/10000100000000060000000000384777_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",中国教育4台
 http://192.168.10.1:8888/rtp/239.2.1.56:4120
-
-#EXTINF:-1 tvg-id="22" tvg-name="BRTV文艺高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV2.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225868/10000100000000060000000000025097_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京文艺[高清]
-http://192.168.10.1:8888/rtp/239.2.1.242:8000
-#EXTINF:-1 tvg-id="23" tvg-name="BRTV纪实科教高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV3.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226143/10000100000000060000000001010594_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京纪实科教[高清]
-http://192.168.10.1:8888/rtp/239.2.1.115:8000
-#EXTINF:-1 tvg-id="24" tvg-name="BRTV影视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV4.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226094/10000100000000060000000000804258_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京影视[高清]
-http://192.168.10.1:8888/rtp/239.2.1.158:8000
-#EXTINF:-1 tvg-id="25" tvg-name="BRTV财经高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV5.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226134/10000100000000060000000001010593_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京财经[高清]
-http://192.168.10.1:8888/rtp/239.2.1.116:8000
-#EXTINF:-1 tvg-id="26" tvg-name="BRTV体育休闲高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV6.png" group-title="北京",北京体育休闲[高清]
-http://192.168.10.1:8888/rtp/239.2.1.243:8000
-#EXTINF:-1 tvg-id="27" tvg-name="BRTV生活高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV7.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226141/10000100000000060000000001010592_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京生活[高清]
-http://192.168.10.1:8888/rtp/239.2.1.117:8000
-#EXTINF:-1 tvg-id="29" tvg-name="BRTV新闻高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV9.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226092/10000100000000060000000000804251_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京新闻[高清]
-http://192.168.10.1:8888/rtp/239.2.1.159:8000
-#EXTINF:-1 tvg-id="28" tvg-name="BRTV卡酷少儿高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV10.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226133/10000100000000060000000000943150_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卡酷少儿[高清]
-http://192.168.10.1:8888/rtp/239.2.1.189:8000
-#EXTINF:-1 tvg-id="131" tvg-name="BTV国际频道" tvg-logo="http://532i.github.io/TVlist/logo/BRTVGUOJI.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225804/10000100000000060000000000025033_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京国际[高清]
-http://192.168.10.1:8888/rtp/239.2.1.235:8000
-
-#EXTINF:-1 tvg-id="34" tvg-name="萌宠TV" tvg-logo="http://532i.github.io/TVlist/logo/BJMENGCHONG.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226071/10000100000000060000000000405011_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",萌宠TV[高清]
-http://192.168.10.1:8888/rtp/239.2.1.102:8002
-#EXTINF:-1 tvg-id="36" tvg-name="淘Baby" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOBABY.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226053/10000100000000060000000000362332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘Baby[高清]
-http://192.168.10.1:8888/rtp/239.2.1.238:8002
-#EXTINF:-1 tvg-id="37" tvg-name="淘剧场" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOJVCHANG.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226005/10000100000000060000000000285122_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘剧场[高清]
-http://192.168.10.1:8888/rtp/239.2.1.95:8002
-#EXTINF:-1 tvg-id="38" tvg-name="淘电影" tvg-logo="http://532i.github.io/TVlist/logo/BJTAODIANYING.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225965/10000100000000060000000000157832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘电影[高清]
-http://192.168.10.1:8888/rtp/239.2.1.250:8002
-#EXTINF:-1 tvg-id="39" tvg-name="淘娱乐" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOYULE.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘娱乐[高清]
-http://192.168.10.1:8888/rtp/239.2.1.100:8002
-#EXTINF:-1 tvg-id="301" tvg-logo="http://532i.github.io/TVlist/logo/BJFANGSHAN.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226077/10000100000000060000000000405017_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京房山[高清]
-http://192.168.10.1:8888/rtp/239.2.1.96:8002
-#EXTINF:-1 tvg-id="302" tvg-logo="http://532i.github.io/TVlist/logo/BJCHAOYANG.png" group-title="北京",北京朝阳[高清]
-http://192.168.10.1:8888/rtp/239.3.1.163:8001
-#EXTINF:-1 tvg-id="303" tvg-logo="http://532i.github.io/TVlist/logo/BJMIYUN.png" group-title="北京",北京密云[高清]
-http://192.168.10.1:8888/rtp/239.3.1.154:8001
-#EXTINF:-1 tvg-id="304" tvg-logo="http://532i.github.io/TVlist/logo/BJTONGZHOU.png" group-title="北京",北京通州[高清]
-http://192.168.10.1:8888/rtp/239.2.1.221:8000
-#EXTINF:-1 tvg-id="305" tvg-logo="http://532i.github.io/TVlist/logo/BJYANQING.png" group-title="北京",北京延庆
-http://192.168.10.1:8888/rtp/239.2.1.187:8000
-#EXTINF:-1 tvg-id="306" tvg-logo="http://532i.github.io/TVlist/logo/BJMENTOUGOU.png" group-title="北京",北京门头沟[高清]
-http://192.168.10.1:8888/rtp/239.2.1.59:8000
-#EXTINF:-1 tvg-id="307" tvg-logo="http://532i.github.io/TVlist/logo/BJPINGGU.png" group-title="北京",北京平谷[高清]
-http://192.168.10.1:8888/rtp/239.2.1.23:8000
 
 #EXTINF:-1 tvg-id="66" tvg-name="睛彩竞技" tvg-logo="http://532i.github.io/TVlist/logo/JCJJ.png" group-title="体验" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226160/10000100000000060000000001464323_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",睛彩竞技[高清]
 http://192.168.10.1:8888/rtp/239.2.1.125:8000
@@ -259,10 +234,31 @@ http://192.168.10.1:8888/rtp/239.2.1.87:4120
 #EXTINF:-1 tvg-id="373" tvg-name="足球" tvg-logo="http://532i.github.io/TVlist/logo/IPTVZUQIU.png" group-title="轮播" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226027/10000100000000060000000000285661_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",足球
 http://192.168.10.1:8888/rtp/239.2.1.89:4120
 
-#EXTINF:-1 tvg-id="341" tvg-name="CCTV-4欧洲高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4EUO.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226138/10000100000000060000000001154838_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4中文国际欧洲[高清]
-http://192.168.10.1:8888/rtp/239.2.1.213:4220
-#EXTINF:-1 tvg-id="342" tvg-name="CCTV-4美洲高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4AME.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226149/10000100000000060000000001154841_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4中文国际美洲[高清]
-http://192.168.10.1:8888/rtp/239.2.1.214:4220
+#EXTINF:-1 tvg-id="34" tvg-name="萌宠TV" tvg-logo="http://532i.github.io/TVlist/logo/BJMENGCHONG.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226071/10000100000000060000000000405011_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",萌宠TV[高清]
+http://192.168.10.1:8888/rtp/239.2.1.102:8002
+#EXTINF:-1 tvg-id="36" tvg-name="淘Baby" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOBABY.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226053/10000100000000060000000000362332_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘Baby[高清]
+http://192.168.10.1:8888/rtp/239.2.1.238:8002
+#EXTINF:-1 tvg-id="37" tvg-name="淘剧场" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOJVCHANG.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226005/10000100000000060000000000285122_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘剧场[高清]
+http://192.168.10.1:8888/rtp/239.2.1.95:8002
+#EXTINF:-1 tvg-id="38" tvg-name="淘电影" tvg-logo="http://532i.github.io/TVlist/logo/BJTAODIANYING.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225965/10000100000000060000000000157832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘电影[高清]
+http://192.168.10.1:8888/rtp/239.2.1.250:8002
+#EXTINF:-1 tvg-id="39" tvg-name="淘娱乐" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOYULE.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘娱乐[高清]
+http://192.168.10.1:8888/rtp/239.2.1.100:8002
+#EXTINF:-1 tvg-id="301" tvg-logo="http://532i.github.io/TVlist/logo/BJFANGSHAN.png" group-title="北京" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226077/10000100000000060000000000405017_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京房山[高清]
+http://192.168.10.1:8888/rtp/239.2.1.96:8002
+#EXTINF:-1 tvg-id="302" tvg-logo="http://532i.github.io/TVlist/logo/BJCHAOYANG.png" group-title="北京",北京朝阳[高清]
+http://192.168.10.1:8888/rtp/239.3.1.163:8001
+#EXTINF:-1 tvg-id="303" tvg-logo="http://532i.github.io/TVlist/logo/BJMIYUN.png" group-title="北京",北京密云[高清]
+http://192.168.10.1:8888/rtp/239.3.1.154:8001
+#EXTINF:-1 tvg-id="304" tvg-logo="http://532i.github.io/TVlist/logo/BJTONGZHOU.png" group-title="北京",北京通州[高清]
+http://192.168.10.1:8888/rtp/239.2.1.221:8000
+#EXTINF:-1 tvg-id="305" tvg-logo="http://532i.github.io/TVlist/logo/BJYANQING.png" group-title="北京",北京延庆
+http://192.168.10.1:8888/rtp/239.2.1.187:8000
+#EXTINF:-1 tvg-id="306" tvg-logo="http://532i.github.io/TVlist/logo/BJMENTOUGOU.png" group-title="北京",北京门头沟[高清]
+http://192.168.10.1:8888/rtp/239.2.1.59:8000
+#EXTINF:-1 tvg-id="307" tvg-logo="http://532i.github.io/TVlist/logo/BJPINGGU.png" group-title="北京",北京平谷[高清]
+http://192.168.10.1:8888/rtp/239.2.1.23:8000
+
 #EXTINF:-1 tvg-id="343" tvg-name="CGTN 英语高清" tvg-logo="http://532i.github.io/TVlist/logo/CGTN.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226151/10000100000000060000000001154843_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN新闻[高清]
 http://192.168.10.1:8888/rtp/239.2.1.215:4220
 #EXTINF:-1 tvg-id="344" tvg-name="CGTN 英文纪录高清" tvg-logo="http://532i.github.io/TVlist/logo/CGTNJILU.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226153/10000100000000060000000001154845_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN记录[高清]
@@ -275,8 +271,10 @@ http://192.168.10.1:8888/rtp/239.2.1.218:4220
 http://192.168.10.1:8888/rtp/239.2.1.219:4220
 #EXTINF:-1 tvg-id="348" tvg-name="CGTN 俄语高清" tvg-logo="http://532i.github.io/TVlist/logo/CGTNEY.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226144/10000100000000060000000001154854_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN俄语[高清]
 http://192.168.10.1:8888/rtp/239.2.1.220:4220
-
-
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV-16高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-16.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.206:8000
+#EXTINF:-1 tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4K.png" group-title="4K",CCTV-4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.245:2000
 #EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV4K.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视4K超高清
 http://192.168.10.1:8888/rtp/239.2.1.118:8000
 #EXTINF:-1 tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HUNAN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视4K超高清
@@ -313,7 +311,6 @@ http://192.168.10.1:8888/rtp/239.2.1.249:8002
 http://192.168.10.1:8888/rtp/239.2.1.236:2000
 #EXTINF:-1 tvg-id="36" tvg-name="求索4K" tvg-logo="http://532i.github.io/TVlist/logo/QSJL.png" group-title="4K",求索记录4K
 http://192.168.10.1:8888/rtp/239.2.1.107:8000
-
 
 #EXTINF:-1 tvg-logo="http://532i.github.io/TVlist/logo/BJIPTV.png" group-title="测试",测试-1
 http://192.168.10.1:8888/rtp/239.2.1.139:8000
