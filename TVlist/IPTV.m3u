@@ -177,6 +177,47 @@ http://192.168.10.1:8888/rtp/239.2.1.250:8002
 #EXTINF:-1 tvg-id="39" tvg-name="淘娱乐" tvg-logo="http://532i.github.io/TVlist/logo/BJTAOYULE.png" group-title="体验" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226073/10000100000000060000000000405013_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",淘娱乐[高清]
 http://192.168.10.1:8888/rtp/239.2.1.100:8002
 
+#EXTINF:-1 tvg-id="40" tvg-name="4K超清" tvg-logo="http://532i.github.io/TVlist/logo/BJ4K.png" group-title="4K",4K超清
+http://192.168.10.1:8888/rtp/239.2.1.249:8002
+#EXTINF:-1 tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4K.png" group-title="4K",CCTV-4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.245:2000
+#EXTINF:-1 tvg-id="16" tvg-name="CCTV-16高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-16.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.206:8000
+#EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV4K.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.118:8000
+#EXTINF:-1 tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HUNAN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.112:3002
+#EXTINF:-1 tvg-id="44" tvg-name="江苏卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGSU.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225881/10000100000000060000000000025507_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.113:3002
+#EXTINF:-1 tvg-id="46" tvg-name="浙江卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/ZHEJIANG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225957/10000100000000060000000000146902_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",浙江卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.114:3004
+#EXTINF:-1 tvg-id="45" tvg-name="东方卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/DONGFANG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225883/10000100000000060000000000025534_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.119:3006
+#EXTINF:-1 tvg-id="72" tvg-name="广东卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/GUANGDONG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225983/10000100000000060000000000176932_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广东卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.27:2000
+#EXTINF:-1 tvg-id="74" tvg-name="深圳卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/SHENZHEN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225869/10000100000000060000000000025093_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",深圳卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.28:2000
+#EXTINF:-1 tvg-id="50" tvg-name="山东卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/SHANDONG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226002/10000100000000060000000000205202_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山东卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.144:3004
+#EXTINF:-1 tvg-id="142" tvg-name="四川卫视" tvg-logo="http://532i.github.io/TVlist/logo/SICHUAN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225831/10000100000000060000000000025055_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.241:3000
+#EXTINF:-1 tvg-id="55" tvg-name="贵州卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/GUIZHOU.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226097/10000100000000060000000000736148_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",贵州卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.170:8000
+#EXTINF:-1 tvg-id="51" tvg-name="辽宁卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/LIAONING.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226000/10000100000000060000000000205199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",辽宁卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.171:8000
+#EXTINF:-1 tvg-id="58" tvg-name="江西卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGXI.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226136/10000100000000060000000001103865_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.176:8000
+#EXTINF:-1 tvg-id="57" tvg-name="重庆卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/CHONGQING.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226147/10000100000000060000000001103866_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",重庆卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.177:8000
+#EXTINF:-1 tvg-id="48" tvg-name="天津卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/TIANJIN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225984/10000100000000060000000000176931_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",天津卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.178:8000
+#EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}", 北京卫视4K超高清
+http://192.168.10.1:8888/rtp/239.2.1.22:8000
+#EXTINF:-1 tvg-id="36" tvg-name="求索4K" tvg-logo="http://532i.github.io/TVlist/logo/QSJL.png" group-title="4K",求索记录4K
+http://192.168.10.1:8888/rtp/239.2.1.107:8000
+#EXTINF:-1 tvg-id="401" tvg-name="爱上4K" tvg-logo="http://532i.github.io/TVlist/logo/AISHANG4K.png" group-title="4K",爱上4K
+http://192.168.10.1:8888/rtp/239.2.1.236:2000
+
 #EXTINF:-1 tvg-id="202" tvg-name="热播剧场" tvg-logo="http://532i.github.io/TVlist/logo/IPTVREBOJVCHANG.png" group-title="轮播" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225855/10000100000000060000000000025078_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",热播剧场
 http://192.168.10.1:8888/rtp/239.2.1.194:9020
 #EXTINF:-1 tvg-id="203" tvg-name="经典电影" tvg-logo="http://532i.github.io/TVlist/logo/IPTVJINGDIANDIANYING.png" group-title="轮播" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225857/10000100000000060000000000025082_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",经典电影
@@ -271,47 +312,6 @@ http://192.168.10.1:8888/rtp/239.2.1.218:4220
 http://192.168.10.1:8888/rtp/239.2.1.219:4220
 #EXTINF:-1 tvg-id="348" tvg-name="CGTN 俄语高清" tvg-logo="http://532i.github.io/TVlist/logo/CGTNEY.png" group-title="央视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226144/10000100000000060000000001154854_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN俄语[高清]
 http://192.168.10.1:8888/rtp/239.2.1.220:4220
-
-#EXTINF:-1 tvg-id="16" tvg-name="CCTV-16高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-16.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.206:8000
-#EXTINF:-1 tvg-id="85" tvg-name="CCTV4K超高清" tvg-logo="http://532i.github.io/TVlist/logo/CCTV-4K.png" group-title="4K",CCTV-4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.245:2000
-#EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV4K.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.118:8000
-#EXTINF:-1 tvg-id="41" tvg-name="湖南卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HUNAN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.112:3002
-#EXTINF:-1 tvg-id="44" tvg-name="江苏卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGSU.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225881/10000100000000060000000000025507_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.113:3002
-#EXTINF:-1 tvg-id="46" tvg-name="浙江卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/ZHEJIANG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225957/10000100000000060000000000146902_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",浙江卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.114:3004
-#EXTINF:-1 tvg-id="45" tvg-name="东方卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/DONGFANG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225883/10000100000000060000000000025534_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.119:3006
-#EXTINF:-1 tvg-id="72" tvg-name="广东卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/GUANGDONG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225983/10000100000000060000000000176932_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广东卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.27:2000
-#EXTINF:-1 tvg-id="74" tvg-name="深圳卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/SHENZHEN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225869/10000100000000060000000000025093_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",深圳卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.28:2000
-#EXTINF:-1 tvg-id="50" tvg-name="山东卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/SHANDONG.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226002/10000100000000060000000000205202_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山东卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.144:3004
-#EXTINF:-1 tvg-id="142" tvg-name="四川卫视" tvg-logo="http://532i.github.io/TVlist/logo/SICHUAN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225831/10000100000000060000000000025055_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.241:3000
-#EXTINF:-1 tvg-id="55" tvg-name="贵州卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/GUIZHOU.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226097/10000100000000060000000000736148_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",贵州卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.170:8000
-#EXTINF:-1 tvg-id="51" tvg-name="辽宁卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/LIAONING.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226000/10000100000000060000000000205199_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",辽宁卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.171:8000
-#EXTINF:-1 tvg-id="58" tvg-name="江西卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JIANGXI.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226136/10000100000000060000000001103865_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.176:8000
-#EXTINF:-1 tvg-id="57" tvg-name="重庆卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/CHONGQING.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226147/10000100000000060000000001103866_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",重庆卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.177:8000
-#EXTINF:-1 tvg-id="48" tvg-name="天津卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/TIANJIN.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225984/10000100000000060000000000176931_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",天津卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.178:8000
-#EXTINF:-1 tvg-id="121" tvg-name="BRTV北京卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/BRTV.png" group-title="4K" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}", 北京卫视4K超高清
-http://192.168.10.1:8888/rtp/239.2.1.22:8000
-#EXTINF:-1 tvg-id="36" tvg-name="求索4K" tvg-logo="http://532i.github.io/TVlist/logo/QSJL.png" group-title="4K",求索记录4K
-http://192.168.10.1:8888/rtp/239.2.1.107:8000
-#EXTINF:-1 tvg-id="401" tvg-name="爱上4K" tvg-logo="http://532i.github.io/TVlist/logo/AISHANG4K.png" group-title="4K",爱上4K
-http://192.168.10.1:8888/rtp/239.2.1.236:2000
-#EXTINF:-1 tvg-id="40" tvg-name="4K超清" tvg-logo="http://532i.github.io/TVlist/logo/BJ4K.png" group-title="4K",4K超清
-http://192.168.10.1:8888/rtp/239.2.1.249:8002
 
 #EXTINF:-1 tvg-logo="http://532i.github.io/TVlist/logo/BJIPTV.png" group-title="测试",测试-1
 http://192.168.10.1:8888/rtp/239.2.1.139:8000
