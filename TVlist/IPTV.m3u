@@ -85,10 +85,6 @@ http://192.168.10.1:8888/rtp/239.2.1.148:8072
 http://192.168.10.1:8888/rtp/239.2.1.42:8172
 #EXTINF:-1 tvg-id="156" tvg-name="内蒙古卫视" tvg-logo="http://532i.github.io/TVlist/logo/NEIMENGGU.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226225/422332751.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视
 http://192.168.10.1:8888/rtp/239.2.1.204:8224
-
-
-
-
 #EXTINF:-1 tvg-id="53" tvg-name="黑龙江卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/HEILONGJIANG.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221225864/10000100000000060000000000025092_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",黑龙江卫视
 http://192.168.10.1:8888/rtp/239.2.1.133:8016
 #EXTINF:-1 tvg-id="78" tvg-name="吉林卫视高清" tvg-logo="http://532i.github.io/TVlist/logo/JILIN.png" group-title="卫视" catchup="default" catchup-source="http://iptv.local:8080/rtsp/61.135.88.136/TVOD/88888892/224/3221226161/10000100000000060000000001233339_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",吉林卫视
